@@ -1,0 +1,19 @@
+{
+  "name": "crater-qa-e2e-system-tests",
+  "version": "1.0.0",
+  "description": "Playwright GUI UI/E2E & System/Lifecycle Test Suite for Crater (3-Person Graduate QA Project)",
+  "scripts": {
+    "test": "playwright test",
+    "test:person1": "playwright test tests/person1.ui.spec.ts tests/person1.system.spec.ts",
+    "test:person2": "playwright test tests/person2.ui.spec.ts tests/person2.system.spec.ts",
+    "test:person3": "playwright test tests/person3.ui.spec.ts tests/person3.system.spec.ts",
+    "gui": "playwright test --ui",
+    "gui:system": "playwright test --project=\"System & Lifecycle Tests\" --ui",
+    "gui:person3:system": "playwright test tests/person3.system.spec.ts --ui",
+    "gui:headed": "playwright test --project=\"System & Lifecycle Tests\" --headed",
+    "report": "playwright show-report playwright-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
