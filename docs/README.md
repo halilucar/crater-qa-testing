@@ -14,6 +14,7 @@ Bu klasör, Yüksek Lisans Yazılım Kalitesi ve Test Teknikleri dersi kapsamın
 
 ## Dokümanlar
 - **Ana Test Planı ve 126 Gereksinim Kataloğu:** [crater_test_plan_and_requirements.md](./crater_test_plan_and_requirements.md)
+- **Ekip Arkadaşları (Kişi 1 & Kişi 2) İçin AI Master Promptu:** [EKIP_AI_MASTER_PROMPT.md](./EKIP_AI_MASTER_PROMPT.md)
 - **Kişi 3 Detaylı Test Raporu & Hata Kataloğu:** [PERSON3_TEST_RAPORU.md](./PERSON3_TEST_RAPORU.md)
 - **Playwright GUI Sistem Testi Sunum Rehberi:** [GUI_TEST_SUNUM_REHBERI.md](./GUI_TEST_SUNUM_REHBERI.md)
 - **Görsel Ekran Görüntüleri:** `./evidence/` (`TC-PAY-023.png` – `TC-PAY-038.png`)
